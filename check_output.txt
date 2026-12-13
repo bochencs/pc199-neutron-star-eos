@@ -1,0 +1,1 @@
+{"valid": true, "level": "A", "milestone": "L3", "score": 3.387275, "objective": 3.387275, "improves_record": true, "enclosure": ["1.800000", "5.187275"], "unit": "10^34 dyn cm^-2", "leaves": 247, "retained_leaves": 112, "message": "Certified outer enclosure and a feasible witness for the frozen model."}
